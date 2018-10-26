@@ -2,6 +2,4 @@
 --- | ---
 ---
 
-This is some other text.
-
-H_2_O is a liquid.
+Setup a Linux Environment
