@@ -58,4 +58,7 @@ To install files on a Zebra printer, the [Zebra Setup Utilities](https://www.zeb
 
 11. Once the files are added to the printer, the font needs a letter/numeric font assignment to be used in the ZPL format for printing. To do this, the Font Assignment command, ^CW, is used.
     * Open direct communication with the printer and send the following ZPL command string: ``^XA^CW1,E:ANMDS.TTF ^XZ``. Replace the ``1`` after ``^CW`` with your desired letter/number reference.
-> **Note:** The printer will not permanently store the Font Assignment command - if the printer powers off, this setting is lost. Send the font assignment command at the beginning of every format or you can use an Autoexec file, which will automatically send the settings when the printer is powered on: ``^XA^DFE:AUTOEXEC.ZPL^CW1,E:ANMDS.TTF^SEE:GB.DAT^XZ``
+
+12. With the font and encoding file installed on the printer, you're ready for a test print with QZ Tray. Head over to our [Raw Encoding](https://qz.io/wiki/raw-encoding#zpl-simplified-chinese) page to view Simplified Chinese ZPLII example code.
+
+> **Note:** The printer will not permanently store the Font Assignment command (^CW) or Encoding table command (^SE) -- if the printer powers off, these settings are lost. Send both of these commands at the beginning of every format or you can use an Autoexec file, which automatically sends these settings when the printer is powered on: ``^XA^DFE:AUTOEXEC.ZPL^CW1,E:ANMDS.TTF^SEE:GB.DAT^XZ``
