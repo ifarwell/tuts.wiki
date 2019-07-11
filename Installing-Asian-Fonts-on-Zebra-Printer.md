@@ -24,16 +24,27 @@ To install files on a Zebra printer, the [Zebra Setup Utilities](https://www.zeb
 
 ### Procedure:
 1. Open the Zebra Setup Utilities software.
+
 2. Select the desired printer from the Installed Printer list.
+
 3. Select the Open Printer Tools button.
+
 4. On the Tools window, select the Action Tab.
+
 5. From the list of actions, select Send File. When selected, the Command Description updates and a text box with a browse button (...) displays.
-6. Select the browse button (...) to navigate to the location of the Andale font pack. Select the Andale ZPL font file to send.
-7. Select the browse button (...) to navigate to the location of the Andale font pack. Select the Andale ZPL font file to send.
+
+6. Select the browse button (...) to navigate to the location of the Andale font pack. Select the Encoding file (.ZSE) to send and store in the Flash memory.
+    * GB.ZSE for Simplified Chinese
+    * BIG5.ZSE for Traditional Chinese
+    * JIS.ZSE for Japanese
+    * UHANGUL.ZSE for Korean
+
+7. Repeat Step 6 but this time send the Andale ZPL font file.
     * Andale_simplified.ZPL for Simplified Chinese
     * Andale_traditional.ZPL for Traditional Chinese
     * Andale_japanese.ZPL for Japanese
-    * Andale_korean.ZPL for Korean)
+    * Andale_korean.ZPL for Korean
+
 8. XXXXXX
 9. XXXXXX
 10. XXXXXX
