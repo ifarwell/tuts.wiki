@@ -16,13 +16,16 @@ To install files on a Zebra printer, the [Zebra Setup Utilities](https://www.zeb
 - A supported Windows PC
 - A supported Zebra Printer
 - Download and install [Zebra Setup Utilities](https://www.zebra.com/us/en/support-downloads/printer-software/printer-setup-utilities.html) software
-- Andale Font Pack (or other font pack)
+- Andale Font Pack (or other font pack) --- this includes the Andale font (ZPL file) and encoding file, which are sent to the printer and stored in flash memory (typically E: location), and a TTF font, which is installed on the PC
 
-
-
-
-### XXXX:
-* XXXX
-* XXXX
-* XXXX
-* XXXX
+### Procedure:
+1. Open the Zebra Setup Utilities software.
+2. Select the desired printer from the Installed Printer list.
+3. Select the Open Printer Tools button.
+4. Select the Action Tab.
+5. Select the Send File button.
+6. XXXXXX
+7. XXXXXX
+8. XXXXXX
+9. XXXXXX
+10. XXXXXX
