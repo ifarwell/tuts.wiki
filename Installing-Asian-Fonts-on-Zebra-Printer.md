@@ -12,8 +12,14 @@ To install files on a Zebra printer, the [Zebra Setup Utilities](https://www.zeb
 > **Note:** Zebra Setup Utilities is Windows only.
 
 
-### XXXX
-XXXX [XXXX](XXXX)
+### Requirements:
+- A supported Windows PC
+- A supported Zebra Printer
+- Download and install [Zebra Setup Utilities](https://www.zebra.com/us/en/support-downloads/printer-software/printer-setup-utilities.html) software
+- Andale Font Pack (or other font pack)
+
+
+
 
 ### XXXX:
 * XXXX
